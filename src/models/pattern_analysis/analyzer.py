@@ -3,7 +3,7 @@
 from typing import Dict, List, Optional
 from collections import defaultdict, Counter
 from datetime import datetime
-from .models import MLModel
+from ..core.base_models import MLModel
 
 
 class PatternAnalyzer(MLModel):
