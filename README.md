@@ -65,7 +65,7 @@ src/
 
 ```bash
 # Clone o repositório
-git clone https://github.com/anderson-ufrj/cidadao.ai-models
+git clone https://github.com/anderson-ntlabs/cidadao.ai-models
 cd cidadao.ai-models
 
 # Instale as dependências
@@ -155,7 +155,7 @@ python src/deployment/huggingface/upload.py --model_path models/anomaly_detector
 
 ## 🔄 Integração com Backend
 
-Este repositório se integra com o [cidadao.ai-backend](https://github.com/anderson-ufrj/cidadao.ai-backend) através de:
+Este repositório se integra com o [cidadao.ai-backend](https://github.com/anderson-ntlabs/cidadao.ai-backend) através de:
 
 - **API REST**: Servidor de inferência FastAPI
 - **Package Integration**: Importação direta como dependência
@@ -185,9 +185,9 @@ results = await client.detect_anomalies(contracts)
 
 ## 🔗 Links Relacionados
 
-- 🏛️ **Backend**: [cidadao.ai-backend](https://github.com/anderson-ufrj/cidadao.ai-backend)
-- 🎨 **Frontend**: [cidadao.ai-frontend](https://github.com/anderson-ufrj/cidadao.ai-frontend)
-- 📚 **Documentação**: [cidadao.ai-docs](https://github.com/anderson-ufrj/cidadao.ai-docs)
+- 🏛️ **Backend**: [cidadao.ai-backend](https://github.com/anderson-ntlabs/cidadao.ai-backend)
+- 🎨 **Frontend**: [cidadao.ai-frontend](https://github.com/anderson-ntlabs/cidadao.ai-frontend)
+- 📚 **Documentação**: [cidadao.ai-docs](https://github.com/anderson-ntlabs/cidadao.ai-docs)
 - 🤗 **HuggingFace**: [cidadao-ai organization](https://huggingface.co/cidadao-ai)
 
 ## 📈 Status do Projeto
@@ -212,7 +212,7 @@ Distribuído sob a licença MIT. Veja `LICENSE` para mais informações.
 ## 👨‍💻 Autor
 
 **Anderson Henrique da Silva**  
-📧 andersonhs27@gmail.com | 💻 [GitHub](https://github.com/anderson-ufrj)
+📧 andersonhs27@gmail.com | 💻 [GitHub](https://github.com/anderson-ntlabs)
 
 ---
 

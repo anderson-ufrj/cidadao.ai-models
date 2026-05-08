@@ -6,7 +6,7 @@ O repositório `cidadao.ai-models` é o **hub especializado de modelos de IA/ML*
 
 ### 🔗 **Integração com Ecossistema Cidadão.IA**
 - **🏛️ Backend Principal**: [cidadao.ai-backend](https://huggingface.co/spaces/neural-thinker/cidadao.ai-backend) (HuggingFace Spaces)
-- **🤖 Modelos de IA**: [cidadao.ai-models](https://github.com/anderson-ufrj/cidadao.ai-models) → HuggingFace Models
+- **🤖 Modelos de IA**: [cidadao.ai-models](https://github.com/anderson-ntlabs/cidadao.ai-models) → HuggingFace Models
 - **⚡ Inferência**: Modelos servidos via HF Hub, processados no backend Space
 
 ---

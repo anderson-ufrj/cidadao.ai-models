@@ -18,7 +18,7 @@ setup(
     description="Specialized ML models for Brazilian government transparency analysis",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/anderson-ufrj/cidadao.ai-models",
+    url="https://github.com/anderson-ntlabs/cidadao.ai-models",
     packages=find_packages(where="src"),
     package_dir={"": "src"},
     classifiers=[
@@ -61,8 +61,8 @@ setup(
     },
     keywords="transparency, government, brazil, machine-learning, anomaly-detection",
     project_urls={
-        "Bug Reports": "https://github.com/anderson-ufrj/cidadao.ai-models/issues",
-        "Source": "https://github.com/anderson-ufrj/cidadao.ai-models",
-        "Documentation": "https://github.com/anderson-ufrj/cidadao.ai-models/wiki",
+        "Bug Reports": "https://github.com/anderson-ntlabs/cidadao.ai-models/issues",
+        "Source": "https://github.com/anderson-ntlabs/cidadao.ai-models",
+        "Documentation": "https://github.com/anderson-ntlabs/cidadao.ai-models/wiki",
     },
 )
